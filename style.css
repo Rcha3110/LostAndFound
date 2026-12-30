@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Changa+One:ital@0;1&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+:root{
+    /* var(name) */
+    --primary-button: #0393af;
+    --primary-button-hover: #05697E;
+    --primary-button-active: #095667;
+    --Subtle-Section: #f1f8fa;
+    --Card-Background: #f1f8fa;
+    --Selected-Active-Tab-Background:#dcecf1;
+    --Subtle-Borders-Outlines:#c1dde5;
+    --Focus-Rings-Icons: #96c8d7;
+    --Dark-Text-on-Light-Blue: #044a59;
+    --Dark-Mode-Background-Footer:#012e39;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+}
+header{
+    display: flex;
+    padding: 20px;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--Card-Background);
+}
+nav{
+    display: flex;
+    gap:32px;
+    margin: 0 20px 0 0;
+}
+nav a{
+    font-family: "Roboto", sans-serif;
+    font-size: medium;
+    font-weight: 400;
+    font-style: normal;
+    color: var(--Dark-Text-on-Light-Blue);
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-left: 24px;
+}
+.logo h4{ 
+  font-family: "Changa One", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 32px;
+  color: var(--Dark-Text-on-Light-Blue);
+}
+section h2,h4{
+    text-align: center;
+    margin: 10px;
+    padding: 10px;
+    font-family: "Roboto", sans-serif;
+    font-size: 36px;
+    font-weight: 600;
+    font-style: oblique;
+    color: var(--Dark-Text-on-Light-Blue);
+}
+section h4{
+    font-size: 24px;
+    font-style: oblique;
+}
+.section-button{
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+}
+.button{
+    padding: 10px 15px;
+    border-radius: 8px;
+    background-color: var(--primary-button);
+    border: none;
+    color: #ffffff;
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+}
+.button:hover{
+    background-color: var(--primary-button-hover);
+}
+.button:active{
+    background-color: var(--primary-button-active);
+}
+hr{
+    border: 1px solid var(--Dark-Mode-Background-Footer);
+}
+.filter{
+    margin: 10px;
+    padding: 5px 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-family: "Roboto", sans-serif;
+}
+.Category-filter{
+    display: flex;
+    gap: 20px;
+}
+.city-filter{
+    display: flex;
+    gap: 20px;
+}
+main{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2,auto);
+    gap: 16px;
+}
