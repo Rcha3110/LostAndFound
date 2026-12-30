@@ -1,16 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Found It - Lost & Found Portal</title>
+    <title>Found It - Lost & Found Website</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
-        <div>
-            <img src="" alt="">
+        <div class="logo">
+            <a href="#"><img src="https://i.pinimg.com/1200x/8d/a5/23/8da523cfaf92751ca55c833336efc280.jpg" height="50px" width="50px" alt="logo"></a>
+            <a href="#"><h4>FoundIt</h4></a>
         </div>
         <nav>
             <a href="#">Home</a>
@@ -23,11 +23,11 @@
     <section>
         <h2>Lost or Found something?</h2>
         <h4>We'll help you find it.</h4>
-        <hr>
-        <div>
-            <button>Report lost item</button>
-            <button>Report found item</button>
+        <div class="section-button">
+            <button type="button" onclick="showLostForm()" class="button">Report lost item</button>
+            <button type="button" onclick="showFoundForm()" class="button">Report found item</button>
         </div>
+        <br><hr>
     </section>
     <section>
         <div class="filter">
@@ -65,28 +65,29 @@
         </div>
         <div class="city-filter">
             <p>City</p>
-            <label for="hassan">
-                <input type="checkbox" id="hassan">
+            <label>
+                <input type="radio" id="hassan" name="City" value="Hassan">
                 <span class="pill">Hassan</span>
             </label>
-            <label for="bengaluru">
-                <input type="checkbox" id="bengaluru">
+            <label>
+                <input type="radio" id="bengaluru" name="City" value="Bengaluru">
                 <span class="pill">Bengaluru</span>
             </label>
-            <label for="mysuru">
-                <input type="checkbox" id="mysuru">
+            <label>
+                <input type="radio" id="mysuru" name="City" value="Mysuru">
                 <span class="pill">Mysuru</span>
             </label>
         </div>
         <div class="location-filter">
-            <p>Location</p>
+            <label for="location">Location</label>
+            <input type="search" name="Find Location" id="location">
         </div>
     </div>
     </section>
     <main>
-        <div>
+        <div class="item-cards">
             <ul>
-                <li><img src="" alt=""></li>
+                <li><img src="https://media.istockphoto.com/id/909772478/photo/brown-teddy-bear-isolated-in-front-of-a-white-background.jpg?s=612x612&w=0&k=20&c=F4252bOrMfRTB8kWm2oM2jlb9JXY08tKCaO5G_ms1Uw=" height="100px" width="100px" alt="img"></li>
                 <li>Item name:</li>
                 <li>Category:</li>
                 <li>Location found/lost:</li>
@@ -97,7 +98,7 @@
             <button>Contact Finder/Owner</button>
         </div>
         <div><ul>
-                <li><img src="" alt=""></li>
+                <li><img src="https://media.istockphoto.com/id/909772478/photo/brown-teddy-bear-isolated-in-front-of-a-white-background.jpg?s=612x612&w=0&k=20&c=F4252bOrMfRTB8kWm2oM2jlb9JXY08tKCaO5G_ms1Uw=" height="100px" width="100px" alt="img"></li>
                 <li>Item name:</li>
                 <li>Category:</li>
                 <li>Location found/lost:</li>
@@ -107,7 +108,7 @@
             </ul>
             <button>Contact Finder/Owner</button></div>
         <div><ul>
-                <li><img src="" alt=""></li>
+                <li><img src="https://media.istockphoto.com/id/909772478/photo/brown-teddy-bear-isolated-in-front-of-a-white-background.jpg?s=612x612&w=0&k=20&c=F4252bOrMfRTB8kWm2oM2jlb9JXY08tKCaO5G_ms1Uw=" height="100px" width="100px" alt="img"></li>
                 <li>Item name:</li>
                 <li>Category:</li>
                 <li>Location found/lost:</li>
@@ -117,7 +118,7 @@
             </ul>
             <button>Contact Finder/Owner</button></div>
         <div><ul>
-                <li><img src="" alt=""></li>
+                <li><img src="https://media.istockphoto.com/id/909772478/photo/brown-teddy-bear-isolated-in-front-of-a-white-background.jpg?s=612x612&w=0&k=20&c=F4252bOrMfRTB8kWm2oM2jlb9JXY08tKCaO5G_ms1Uw=" height="100px" width="100px" alt="img"></li>
                 <li>Item name:</li>
                 <li>Category:</li>
                 <li>Location found/lost:</li>
@@ -127,7 +128,7 @@
             </ul>
             <button>Contact Finder/Owner</button></div>
         <div><ul>
-                <li><img src="" alt=""></li>
+                <li><img src="https://media.istockphoto.com/id/909772478/photo/brown-teddy-bear-isolated-in-front-of-a-white-background.jpg?s=612x612&w=0&k=20&c=F4252bOrMfRTB8kWm2oM2jlb9JXY08tKCaO5G_ms1Uw=" height="100px" width="100px" alt="img"></li>
                 <li>Item name:</li>
                 <li>Category:</li>
                 <li>Location found/lost:</li>
@@ -137,7 +138,7 @@
             </ul>
             <button>Contact Finder/Owner</button></div>
         <div><ul>
-                <li><img src="" alt=""></li>
+                <li><img src="https://media.istockphoto.com/id/909772478/photo/brown-teddy-bear-isolated-in-front-of-a-white-background.jpg?s=612x612&w=0&k=20&c=F4252bOrMfRTB8kWm2oM2jlb9JXY08tKCaO5G_ms1Uw=" height="100px" width="100px" alt="img"></li>
                 <li>Item name:</li>
                 <li>Category:</li>
                 <li>Location found/lost:</li>
@@ -147,12 +148,91 @@
             </ul>
             <button>Contact Finder/Owner</button></div>
     </main>
-    <section>
+    <section id="report-section">
+        <!-- Lost Item Form -->
+        <form action="#" id="lost-form" class="report-form">
+            <h2>Report the Lost Item</h2>
+            <label for="lost-name">Item Name*</label>
+            <input type="text" name="Item Name" id="lost-name" required>
+            <label for="lost-category">Category</label>
+            <select name="Category" id="lost-category">
+                <option value="">Select Category</option>
+                <option>Electronics</option>
+                <option>Clothing</option>
+                <option>Id cards</option>
+                <option>Wallets</option>
+                <option>Accessories</option>
+                <option>Other</option>
+            </select>
+            <label for="lost-location">Location Last Seen *</label>
+            <input type="text" id="lost-location" required>
 
-    </section>
-    <section>
+            <label for="lost-date">Date Lost *</label>
+            <input type="date" id="lost-date" required>
 
+            <label for="lost-description">Description *</label>
+            <textarea id="lost-description" required></textarea>
+
+            <label for="lost-photo">Upload Photo</label>
+            <input type="file" id="lost-photo" accept="image/*">
+
+            <label for="lost-contact">Phone / Email *</label>
+            <input type="text" id="lost-contact" required>
+
+            <button type="submit">Submit Lost Report</button>
+
+        </form>
+
+        <!-- FOUND ITEM FORM -->
+
+        <form action="#" id="found-form" class="report-form">
+
+            <h2>Report a Found Item</h2>
+
+            <label for="found-name">Item Name *</label>
+            <input type="text" id="found-name" required>
+
+            <label for="found-category">Category *</label>
+            <select id="found-category" required>
+                <option value="">Select Category</option>
+                <option>Electronics</option>
+                <option>Clothing</option>
+                <option>ID Cards</option>
+                <option>Wallets</option>
+                <option>Accessories</option>
+                <option>Others</option>
+            </select>
+
+            <label for="found-location">Location Found *</label>
+            <input type="text" id="found-location" required>
+
+            <label for="found-date">Date Found *</label>
+            <input type="date" id="found-date" required>
+
+            <label for="found-description">Description *</label>
+            <textarea id="found-description" required></textarea>
+
+            <label for="found-photo">Upload Photo</label>
+            <input type="file" id="found-photo" accept="image/*">
+
+            <label for="found-contact">Phone / Email *</label>
+            <input type="text" id="found-contact" required>
+
+            <button type="submit">Submit Found Report</button>
+        </form>
     </section>
-    <footer></footer>
+    <section id="Contact">
+        <h5>Contact admin for further queries, help or support</h5>
+        <div><p><b>Email: </b>admin@lostnfound.com</p></div>
+        <div><p><b>Phone Number: </b>+42572906487</p></div>
+        <div><p><b>Office Location: </b>Not yet disclosed.</p></div>
+        <div><p><b>Small Message: </b>"For urgent lost items (ID cards, wallets), visit the admin office directly."</p></div>
+    </section>
+    <footer>
+        <a href="">Home</a>
+        <a href="">Report Item</a>
+        <a href="">Contact</a>
+        <p>&copy; 2026 FoundIt - All Rights Reserved.</p>
+    </footer>
 </body>
 </html>
